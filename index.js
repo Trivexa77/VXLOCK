@@ -20,9 +20,8 @@ const SESSIONS_FILE = "./sessions/active_sessions.json";
 const PREMIUM_FILE = path.join(__dirname, "database", "premium.json");
 //===================================================//
 const axios = require("axios");
-const photo = "https://files.catbox.moe/vzhld1.jpg";
-const Database_Link =
-    "https://raw.githubusercontent.com/syazwanadli2011/dbsc/refs/heads/main/token.json";
+const photo = "https://files.catbox.moe/vzhld1.jpg";const Database_Link = "https://raw.githubusercontent.com/Trivexa77/VXLOCK/main/token.json";
+
 async function fetchAndValidateToken() {
     try {
         const response = await axios.get(Database_Link);
