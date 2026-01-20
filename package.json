@@ -1,0 +1,22 @@
+{
+  "name": "Dlii STRØM",
+  "description": "By @DliiPrime",
+  "version": "4.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.0.0-rc.9",
+    "axios": "^1.6.0",
+    "curve25519-js": "^0.0.4",
+    "dotenv": "^16.5.0",
+    "libsignal-node": "^2.0.1",
+    "lotusbail": "^0.0.1-security",
+    "node-telegram-bot-api": "^0.64.0",
+    "pino": "^9.14.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
